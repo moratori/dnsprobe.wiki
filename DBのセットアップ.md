@@ -1,7 +1,0 @@
-## MariaDB
-
-(TBD)
-
-## InfluxDB
-
-(TBD)
